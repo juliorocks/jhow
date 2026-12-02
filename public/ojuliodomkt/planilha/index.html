@@ -1,0 +1,51 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Como analisar sua planilha com IA sem expor dados | @ojuliodomkt</title><meta name="description" content="Use os 7 prompts para achar erros, revisar fórmulas e comparar cenários, trabalhando só com trechos anonimizados.">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{background:#F5F3EE;color:#0B1020;font:17px/1.6 Inter,system-ui,-apple-system,sans-serif}
+.largura{max-width:720px;margin:auto;padding:0 16px}
+header{background:radial-gradient(circle at 85% 10%,#233a78,#0B1020 60%);color:#fff;padding:40px 0 44px}
+.selo{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1,h2,h3{font-family:Archivo,'Arial Black',system-ui,sans-serif;font-weight:900;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,8vw,50px);margin:16px 0}h1 em{font-style:normal;color:#39FF14}
+header p{color:#d3d8ea;max-width:56ch}
+.botao{display:inline-block;background:#39FF14;color:#0B1020;font-weight:700;border-radius:99px;padding:13px 24px;text-decoration:none;margin-top:22px}
+h2{font-size:26px;margin:44px 0 16px}h2::after{content:"";display:block;width:56px;height:6px;background:#39FF14;margin-top:10px}
+.passo,.cartao{background:#fff;border:1.5px solid #0B1020;border-radius:14px;padding:20px;margin-bottom:16px}
+.numero{display:inline-block;background:#0B1020;color:#39FF14;font-weight:900;border-radius:8px;padding:2px 12px;margin-bottom:10px}
+h3{font-size:20px;margin-bottom:8px}
+.comando{margin-top:14px;background:#0B1020;color:#f5f3ee;border-radius:10px;padding:14px}
+.comando pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,Menlo,monospace}
+.copiar{font:700 14px system-ui,sans-serif;background:#39FF14;color:#0B1020;border:0;border-radius:99px;padding:8px 18px;margin-top:12px;cursor:pointer}
+label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #d5d8e0;cursor:pointer}
+label input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:#0B1020}
+.aviso{border-left:6px solid #39FF14;padding:6px 0 6px 14px;margin:24px 0}
+.links a{color:#0B1020;font-weight:700}
+footer{background:#0B1020;color:#d3d8ea;text-align:center;padding:36px 0 40px;margin-top:48px}
+footer a{color:#fff}footer .botao{color:#0B1020;margin:0 0 22px}footer small{display:block}</style></head><body>
+<header><div class="largura"><div class="selo">IA para empresas</div><h1>Como analisar sua planilha com IA sem expor dados</h1><p>Use os 7 prompts para achar erros, revisar fórmulas e comparar cenários, trabalhando só com trechos anonimizados.</p>
+<a class="botao" href="/ojuliodomkt/planilha/material.pdf" download>Baixar o PDF</a></div></header>
+<main class="largura">
+<h2>Passo a passo</h2>
+<article class="passo"><span class="numero">01</span><h3>Prepare o trecho que vai enviar</h3><p>Antes de colar qualquer coisa, tire nomes, CPFs, CNPJs, e-mails e valores reais. Troque por exemplos fictícios, códigos ou números arredondados. Envie só as linhas necessárias, não o arquivo inteiro.</p></article>
+<article class="passo"><span class="numero">02</span><h3>Troque os campos e responda às perguntas</h3><p>Copie o prompt, preencha os campos entre [colchetes] e cole no assistente de IA que você usa. Se ele pedir mais informações, responda. Isso evita respostas genéricas.</p></article>
+<article class="passo"><span class="numero">03</span><h3>Teste na sua planilha antes de usar</h3><p>Aplique fórmulas e sugestões primeiro em uma cópia. Compare o resultado com uma conta feita à mão em 2 ou 3 linhas. Só depois use na planilha de verdade.</p></article>
+<article class="passo"><span class="numero">04</span><h3>Preparar sem expor dados</h3><p>Decidir o que tirar ou trocar antes de pedir ajuda à IA</p><div class="comando"><pre>Quero pedir ajuda à IA com uma planilha sem expor dados sigilosos. Minhas colunas são: [lista de colunas]. Diga o que trocar, tirar ou arredondar em cada uma e como manter os cálculos. Responda em tabela: coluna, risco, o que fazer. Pergunte o que faltar e não invente dados.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">05</span><h3>Achar erros na tabela</h3><p>Encontrar duplicados, vazios e valores estranhos</p><div class="comando"><pre>Quero achar erros na minha planilha de [tipo de planilha]. Vou colar 20 linhas anonimizadas: [trecho]. Aponte duplicados, células vazias, formatos misturados e totais estranhos. Responda em lista: problema, onde está e como corrigir. Pergunte o que faltar e não invente dados.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">06</span><h3>Revisar uma fórmula</h3><p>Entender o que a fórmula faz e se ela está certa</p><div class="comando"><pre>Quero revisar esta fórmula de [Excel ou Google Planilhas]: [fórmula]. Ela deve calcular [objetivo]. Explique em linguagem simples o que ela faz e aponte falhas. Responda em 3 partes: explicação, problemas e versão melhorada. Pergunte o que faltar e não invente dados.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">07</span><h3>Criar uma fórmula nova</h3><p>Pedir a fórmula certa para uma conta que você precisa</p><div class="comando"><pre>Preciso de uma fórmula para [tarefa]. Minhas colunas são: [nome de cada coluna e o que ela guarda]. Uso [Excel ou Google Planilhas]. Responda com a fórmula, um exemplo com 3 linhas fictícias e como copiar para as demais. Pergunte o que faltar e não invente dados.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">08</span><h3>Ler o que a tabela mostra</h3><p>Transformar números soltos em observações e dúvidas</p><div class="comando"><pre>Quero entender o que esta tabela mostra: [cole 10 linhas anonimizadas]. Meu objetivo é [objetivo]. Liste 5 observações, 3 pontos que merecem checagem e 2 perguntas para eu fazer ao time. Responda em tópicos curtos. Pergunte o que faltar e não invente dados.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">09</span><h3>Montar 3 cenários</h3><p>Comparar o pior, o provável e o melhor caso de uma decisão</p><div class="comando"><pre>Quero montar cenários para a decisão [decisão]. Meus números-base, arredondados, são: [receita, custo, margem]. Crie 3 cenários, pior, provável e melhor, variando [variável] em [percentual]%. Mostre em tabela com premissas e resultado. Pergunte o que faltar e não invente dados.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">10</span><h3>Organizar uma planilha nova</h3><p>Definir colunas, regras e totais antes de começar</p><div class="comando"><pre>Quero criar uma planilha para controlar [assunto]. Proponha as colunas, o tipo de dado de cada uma, regras para evitar erro de digitação e 3 totais úteis. Responda em tabela: coluna, tipo, exemplo fictício e motivo. Pergunte o que faltar e não invente dados.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<p class="aviso">Não envie dados sigilosos de clientes, funcionários ou finanças. A IA pode errar: confira cada fórmula e cada número antes de decidir.</p>
+
+
+</main>
+<footer><div class="largura"><a class="botao" href="https://www.instagram.com/ojuliodomkt/" rel="noopener noreferrer" target="_blank">Siga @ojuliodomkt</a>
+<small>Guia prático de apoio; não substitui análise técnica ou jurídica.</small>
+<small><a href="/ojuliodomkt/privacidade">Privacidade</a></small></div></footer>
+<script>document.querySelectorAll('.copiar').forEach((b)=>b.addEventListener('click',async()=>{
+const alvo=b.previousElementSibling;
+try{await navigator.clipboard.writeText(alvo.textContent);b.textContent='Copiado'}
+catch{const r=document.createRange();r.selectNodeContents(alvo);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Texto selecionado: copie'}
+setTimeout(()=>{b.textContent='Copiar comando'},2500)}));</script></body></html>
