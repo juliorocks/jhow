@@ -1,0 +1,54 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Checklist de acesso para agentes de IA | @ojuliodomkt</title><meta name="description" content="Passos para liberar um agente de IA nos sistemas da empresa com acesso mínimo e revisão humana.">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{background:#F5F3EE;color:#0B1020;font:17px/1.6 Inter,system-ui,-apple-system,sans-serif}
+.largura{max-width:720px;margin:auto;padding:0 16px}
+header{background:radial-gradient(circle at 85% 10%,#233a78,#0B1020 60%);color:#fff;padding:40px 0 44px}
+.selo{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1,h2,h3{font-family:Archivo,'Arial Black',system-ui,sans-serif;font-weight:900;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,8vw,50px);margin:16px 0}h1 em{font-style:normal;color:#39FF14}
+header p{color:#d3d8ea;max-width:56ch}
+.botao{display:inline-block;background:#39FF14;color:#0B1020;font-weight:700;border-radius:99px;padding:13px 24px;text-decoration:none;margin-top:22px}
+h2{font-size:26px;margin:44px 0 16px}h2::after{content:"";display:block;width:56px;height:6px;background:#39FF14;margin-top:10px}
+.passo,.cartao{background:#fff;border:1.5px solid #0B1020;border-radius:14px;padding:20px;margin-bottom:16px}
+.numero{display:inline-block;background:#0B1020;color:#39FF14;font-weight:900;border-radius:8px;padding:2px 12px;margin-bottom:10px}
+h3{font-size:20px;margin-bottom:8px}
+.comando{margin-top:14px;background:#0B1020;color:#f5f3ee;border-radius:10px;padding:14px}
+.comando pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,Menlo,monospace}
+.copiar{font:700 14px system-ui,sans-serif;background:#39FF14;color:#0B1020;border:0;border-radius:99px;padding:8px 18px;margin-top:12px;cursor:pointer}
+label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #d5d8e0;cursor:pointer}
+label input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:#0B1020}
+.aviso{border-left:6px solid #39FF14;padding:6px 0 6px 14px;margin:24px 0}
+.links a{color:#0B1020;font-weight:700}
+footer{background:#0B1020;color:#d3d8ea;text-align:center;padding:36px 0 40px;margin-top:48px}
+footer a{color:#fff}footer .botao{color:#0B1020;margin:0 0 22px}footer small{display:block}</style></head><body>
+<header><div class="largura"><div class="selo">IA para empresas</div><h1>Checklist de acesso para agentes de IA</h1><p>Passos para liberar um agente de IA nos sistemas da empresa com acesso mínimo e revisão humana.</p>
+<a class="botao" href="/ojuliodomkt/permissao/material.pdf" download>Baixar o PDF</a></div></header>
+<main class="largura">
+<h2>Passo a passo</h2>
+<article class="passo"><span class="numero">01</span><h3>Defina a tarefa e o responsável</h3><p>Escreva em uma frase o que o agente vai fazer e escolha uma pessoa responsável por ele. Sem tarefa clara, não dá para decidir o que liberar.</p></article>
+<article class="passo"><span class="numero">02</span><h3>Liste sistemas e dados</h3><p>Anote em quais sistemas ele vai entrar e quais dados existem neles. Marque o que é pessoal ou sigiloso e fica fora do alcance.</p></article>
+<article class="passo"><span class="numero">03</span><h3>Comece só com leitura</h3><p>Crie uma conta própria para o agente e libere apenas a leitura. Só permita alterar depois de testar e com aprovação de uma pessoa.</p></article>
+<article class="passo"><span class="numero">04</span><h3>Defina as aprovações</h3><p>Decida quais ações precisam de “ok” humano, como envio a clientes, pagamentos e mudanças em cadastros, e quem aprova cada uma.</p></article>
+<article class="passo"><span class="numero">05</span><h3>Revise e saiba desligar</h3><p>Marque um dia fixo para conferir o registro das ações. Deixe claro quem corta o acesso e como fazer isso.</p></article>
+<article class="passo"><span class="numero">06</span><h3>Mapear o acesso mínimo</h3><p>Peça a uma IA ajuda para listar o que a tarefa realmente precisa. Não cole dados reais.</p><div class="comando"><pre>Vou usar um agente de IA para [tarefa]. Os sistemas envolvidos são [sistemas]. Liste o acesso mínimo necessário em cada um, separando leitura e alteração, e aponte o que deve ficar bloqueado.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">07</span><h3>Definir regras de aprovação</h3><p>Use para decidir quais ações passam por uma pessoa antes de sair.</p><div class="comando"><pre>Estas são as ações que o agente pode fazer: [ações]. Classifique cada uma em: pode fazer sozinho, precisa de aprovação humana ou deve ser proibida. Explique o motivo em uma linha.</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">08</span><h3>Montar a rotina de revisão</h3><p>Crie um roteiro curto para conferir o que o agente fez.</p><div class="comando"><pre>Crie um roteiro de revisão semanal de 10 minutos para conferir as ações de um agente de IA que faz [tarefa], com perguntas simples para o responsável [cargo].</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<p class="aviso">Não cole senhas, CPFs, dados de pagamento ou dados de clientes em ferramentas de IA. Teste com dados fictícios e peça a uma pessoa para revisar tudo.</p>
+<h2>Checklist</h2>
+<div class="cartao"><h3>Antes de liberar</h3><label><input type="checkbox"><span>Escrevi a tarefa do agente em uma frase.</span></label><label><input type="checkbox"><span>Listei os sistemas que ele precisa usar.</span></label><label><input type="checkbox"><span>Defini um responsável pelo agente.</span></label><label><input type="checkbox"><span>Criei uma conta própria para ele.</span></label></div>
+<div class="cartao"><h3>Nível de acesso</h3><label><input type="checkbox"><span>Comecei só com permissão de leitura.</span></label><label><input type="checkbox"><span>Liberei só os dados que a tarefa exige.</span></label><label><input type="checkbox"><span>Bloqueei dados pessoais e sigilosos.</span></label><label><input type="checkbox"><span>Proibi apagar registros.</span></label></div>
+<div class="cartao"><h3>Aprovação humana</h3><label><input type="checkbox"><span>Listei as ações que precisam de “ok”.</span></label><label><input type="checkbox"><span>Defini quem aprova cada uma.</span></label><label><input type="checkbox"><span>Envios a clientes passam por revisão.</span></label><label><input type="checkbox"><span>Pagamentos e alterações passam por revisão.</span></label></div>
+<div class="cartao"><h3>Depois de ligar</h3><label><input type="checkbox"><span>Sei quem desliga o acesso e como.</span></label><label><input type="checkbox"><span>Marquei um dia fixo para revisar o registro.</span></label><label><input type="checkbox"><span>Testei antes com dados fictícios.</span></label><label><input type="checkbox"><span>Revisei as permissões após o primeiro mês.</span></label></div>
+<p><small>As marcações não são salvas ao sair da página.</small></p>
+
+</main>
+<footer><div class="largura"><a class="botao" href="https://www.instagram.com/ojuliodomkt/" rel="noopener noreferrer" target="_blank">Siga @ojuliodomkt</a>
+<small>Guia prático de apoio; não substitui análise técnica ou jurídica.</small>
+<small><a href="/ojuliodomkt/privacidade">Privacidade</a></small></div></footer>
+<script>document.querySelectorAll('.copiar').forEach((b)=>b.addEventListener('click',async()=>{
+const alvo=b.previousElementSibling;
+try{await navigator.clipboard.writeText(alvo.textContent);b.textContent='Copiado'}
+catch{const r=document.createRange();r.selectNodeContents(alvo);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Texto selecionado: copie'}
+setTimeout(()=>{b.textContent='Copiar comando'},2500)}));</script></body></html>
