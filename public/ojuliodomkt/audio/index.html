@@ -1,0 +1,49 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Como usar o prompt de tarefas | @ojuliodomkt</title><meta name="description" content="Transforme a transcrição de um áudio em tabela de tarefas e veja o que ficou sem responsável ou prazo.">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{background:#F5F3EE;color:#0B1020;font:17px/1.6 Inter,system-ui,-apple-system,sans-serif}
+.largura{max-width:720px;margin:auto;padding:0 16px}
+header{background:radial-gradient(circle at 85% 10%,#233a78,#0B1020 60%);color:#fff;padding:40px 0 44px}
+.selo{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1,h2,h3{font-family:Archivo,'Arial Black',system-ui,sans-serif;font-weight:900;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,8vw,50px);margin:16px 0}h1 em{font-style:normal;color:#39FF14}
+header p{color:#d3d8ea;max-width:56ch}
+.botao{display:inline-block;background:#39FF14;color:#0B1020;font-weight:700;border-radius:99px;padding:13px 24px;text-decoration:none;margin-top:22px}
+h2{font-size:26px;margin:44px 0 16px}h2::after{content:"";display:block;width:56px;height:6px;background:#39FF14;margin-top:10px}
+.passo,.cartao{background:#fff;border:1.5px solid #0B1020;border-radius:14px;padding:20px;margin-bottom:16px}
+.numero{display:inline-block;background:#0B1020;color:#39FF14;font-weight:900;border-radius:8px;padding:2px 12px;margin-bottom:10px}
+h3{font-size:20px;margin-bottom:8px}
+.comando{margin-top:14px;background:#0B1020;color:#f5f3ee;border-radius:10px;padding:14px}
+.comando pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,Menlo,monospace}
+.copiar{font:700 14px system-ui,sans-serif;background:#39FF14;color:#0B1020;border:0;border-radius:99px;padding:8px 18px;margin-top:12px;cursor:pointer}
+label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #d5d8e0;cursor:pointer}
+label input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:#0B1020}
+.aviso{border-left:6px solid #39FF14;padding:6px 0 6px 14px;margin:24px 0}
+.links a{color:#0B1020;font-weight:700}
+footer{background:#0B1020;color:#d3d8ea;text-align:center;padding:36px 0 40px;margin-top:48px}
+footer a{color:#fff}footer .botao{color:#0B1020;margin:0 0 22px}footer small{display:block}</style></head><body>
+<header><div class="largura"><div class="selo">IA para empresas</div><h1>Como usar o prompt de tarefas</h1><p>Transforme a transcrição de um áudio em tabela de tarefas e veja o que ficou sem responsável ou prazo.</p>
+<a class="botao" href="/ojuliodomkt/audio/material.pdf" download>Baixar o PDF</a></div></header>
+<main class="largura">
+<h2>Passo a passo</h2>
+<article class="passo"><span class="numero">01</span><h3>Áudio vira tarefas</h3><p>Copie, troque os campos entre [colchetes] e cole no assistente de IA que a sua empresa autoriza.</p><div class="comando"><pre>Segue a transcrição de um áudio do meu sócio. Liste as tarefas em tabela com as colunas: tarefa, responsável e prazo. Se faltar o dado, escreva “não citado”. Não invente responsável nem prazo. Se algo estiver confuso, pergunte antes de responder. Transcrição: [colar transcrição]</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">02</span><h3>Versão ampliada, com dúvidas</h3><p>Copie, troque os campos entre [colchetes] e cole no assistente de IA que a sua empresa autoriza.</p><div class="comando"><pre>Sou [seu cargo] na [tipo de empresa]. Segue a transcrição de um áudio de [nome do sócio]. Liste as tarefas em tabela: tarefa, responsável e prazo. Onde faltar o dado, escreva “não citado”. Depois da tabela, liste em tópicos o que ficou sem dono ou sem prazo. Não invente dados. Se faltar contexto, pergunte antes. Transcrição: [colar transcrição]</pre><button type="button" class="copiar">Copiar comando</button></div></article>
+<article class="passo"><span class="numero">03</span><h3>Transcreva o áudio</h3><p>Passe o áudio do sócio para texto com a ferramenta que você já usa. Se o texto tiver dados sensíveis que a IA não precisa, tire antes.</p></article>
+<article class="passo"><span class="numero">04</span><h3>Cole o prompt e a transcrição</h3><p>Copie o primeiro prompt, troque [colar transcrição] pelo texto e envie ao seu assistente de IA. Responda o que ele perguntar.</p></article>
+<article class="passo"><span class="numero">05</span><h3>Confirme o que ficou “não citado”</h3><p>Leve os itens sem responsável ou prazo ao sócio. Só repasse ao time depois de conferir a tabela com o áudio.</p></article>
+<p class="aviso">Não envie dados de clientes, financeiros ou sigilosos sem autorização. A IA pode errar: revise a tabela antes de repassar ao time.</p>
+<h2>Checklist</h2>
+<div class="cartao"><h3>Antes de colar</h3><label><input type="checkbox"><span>Você tem a transcrição do áudio em texto?</span></label><label><input type="checkbox"><span>Removeu dados sensíveis que não precisam ir?</span></label></div>
+<div class="cartao"><h3>Ao revisar o resultado</h3><label><input type="checkbox"><span>Todo “não citado” foi confirmado com o sócio?</span></label><label><input type="checkbox"><span>As tarefas batem com o que foi dito no áudio?</span></label><label><input type="checkbox"><span>Nenhum responsável ou prazo foi inventado?</span></label></div>
+<p><small>As marcações não são salvas ao sair da página.</small></p>
+
+</main>
+<footer><div class="largura"><a class="botao" href="https://www.instagram.com/ojuliodomkt/" rel="noopener noreferrer" target="_blank">Siga @ojuliodomkt</a>
+<small>Guia prático de apoio; não substitui análise técnica ou jurídica.</small>
+<small><a href="/ojuliodomkt/privacidade">Privacidade</a></small></div></footer>
+<script>document.querySelectorAll('.copiar').forEach((b)=>b.addEventListener('click',async()=>{
+const alvo=b.previousElementSibling;
+try{await navigator.clipboard.writeText(alvo.textContent);b.textContent='Copiado'}
+catch{const r=document.createRange();r.selectNodeContents(alvo);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Texto selecionado: copie'}
+setTimeout(()=>{b.textContent='Copiar comando'},2500)}));</script></body></html>
